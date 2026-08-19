@@ -1,0 +1,6 @@
+{
+  "name": "Pak Freight TMS",
+  "description": "Mobile-friendly Transport Management System built for Pakistani truck transportation businesses with Munshi paperwork, trip tracking, expense logging, and payment recovery management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
